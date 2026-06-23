@@ -1,0 +1,97 @@
+{
+  "parameters": {
+    "contact_dev": {
+      "defaultValue": {
+        "value": "https://wa.me/6281809434440"
+      },
+      "description": "kontak developer",
+      "valueType": "STRING"
+    },
+    "telegram_channel_url": {
+      "defaultValue": {
+        "value": "https://t.me/terapijarum"
+      },
+      "description": "Link channel Telegram",
+      "valueType": "STRING"
+    },
+    "article_url": {
+      "defaultValue": {
+        "value": "https://www.terapijarum.com"
+      },
+      "description": "artikel terapijarum.com",
+      "valueType": "STRING"
+    },
+    "mayar_product_id_prof_plus": {
+      "defaultValue": {
+        "value": "f08f3fe0-873a-40dd-86ec-59e828f58c90"
+      },
+      "description": "UUID produk POINTERA Profesional Plus di Mayar.id",
+      "valueType": "STRING"
+    },
+    "announcement_text": {
+      "defaultValue": {
+        "value": ""
+      },
+      "description": "Pengumuman banner di halaman utama ",
+      "valueType": "STRING"
+    },
+    "mayar_product_id_basic": {
+      "defaultValue": {
+        "value": "75c47d98-91bc-4c4c-82da-1a4dcb113cfa"
+      },
+      "description": "UUID produk POINTERA Basic di Mayar.id",
+      "valueType": "STRING"
+    },
+    "whatsapp_channel_url": {
+      "defaultValue": {
+        "value": "https://www.terapijarum.com/wac"
+      },
+      "description": "Link channel WhatsApp Azdah Terapijarum.com",
+      "valueType": "STRING"
+    },
+    "mayar_product_id_pro": {
+      "defaultValue": {
+        "value": "025afd36-8751-4fe2-b01a-c0072e65ae03"
+      },
+      "description": "UUID produk POINTERA Professional di Mayar.id",
+      "valueType": "STRING"
+    },
+    "force_update_version": {
+      "defaultValue": {
+        "value": ""
+      },
+      "description": "Versi minimum yang harus diupdate ",
+      "valueType": "STRING"
+    },
+    "ebook_links": {
+      "defaultValue": {
+        "value": "https://azdah.myr.id/ebook"
+      },
+      "description": "URL artikel azdah.myr.id/ebook",
+      "valueType": "STRING"
+    },
+    "mayar_api_key_readonly": {
+      "defaultValue": {
+        "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJlOGQxZmYyMi1iMzRkLTQ3ZDctYmNhMi1lMzlmMzJhMTk0ODEiLCJhY2NvdW50SWQiOiI4MDQ0NjM4OS1lMWI3LTQ5M2QtYjhkNS0yNzE5YzllYzExMTAiLCJjcmVhdGVkQXQiOiIxNzgxMzM0NDg1NTczIiwicm9sZSI6ImRldmVsb3BlciIsInNjb3BlIjp7InJlYWQiOnRydWV9LCJzdWIiOiJhemRhaGRldkBnbWFpbC5jb20iLCJuYW1lIjoiQXpkYWgiLCJsaW5rIjoiYXpkYWgiLCJpc1NlbGZEb21haW4iOm51bGwsImlhdCI6MTc4MTMzNDQ4NX0.BdQIIAktdBq9GDPbYGPkffJPBNSR4tNTETL8JUdXRsnrpluopyg8efsOdpkTcoAeNWOuvkOM8cZdbJmxT7HlkkcdO6uTWDEz-zreAyh3v-LPgDL_g28ncdmFusGki1DJwDrNy-QicBS2NNrq3z34o3LNgixD9QF9TZq3W0ZCinNK2gEXT-yYc4sJyG3IUTVRhgkP3-1SvTJ-BV5uLF7eszJVoIEgm6BD57SuNZMoopUcfO4zKxXeEYIVSfCc1qwX3R_rbaBHzFKh0Md1wgMAFLeJRgv8-joHmSdIz1EaIy7u8Fj8BFxVYkV8y71JQ_hC5GwG_v-NZ9nhN8xkJumxRQ"
+      },
+      "description": "API Key Mayar read-only untuk Get Product Detail",
+      "valueType": "STRING"
+    },
+    "product_recommendation_url": {
+      "defaultValue": {
+        "value": ""
+      },
+      "description": "Link produk rekomendasi",
+      "valueType": "STRING"
+    }
+  },
+  "version": {
+    "versionNumber": "5",
+    "updateTime": "2026-06-23T04:57:23.024091Z",
+    "updateUser": {
+      "email": "azdahdev@gmail.com"
+    },
+    "updateOrigin": "CONSOLE",
+    "updateType": "INCREMENTAL_UPDATE"
+  }
+}
